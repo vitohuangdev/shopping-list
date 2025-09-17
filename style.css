@@ -1,0 +1,12 @@
+* {
+  font-size: 1.1rem;
+}
+
+.cool-title {
+  color: red;
+  font-size: 2rem;
+}
+
+.done {
+  text-decoration: line-through;
+}
